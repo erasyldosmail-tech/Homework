@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Omelette Recipe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5; 
+            display: flex;
+            justify-content: center;
+        }
+
+        
+        .recipe-card {
+            max-width: 600px;
+            width: 100%;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            overflow: hidden; 
+        }
+
+        
+        .image-container {
+            width: 100%;
+            height: auto;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover; 
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #333;
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        p.description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+
+        
+        h2 {
+            font-size: 20px;
+            color: #7d3b20; 
+            margin-top: 25px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #eee;
+            font-weight: 500;
+        }
+
+        
+        .instructions ol {
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        .instructions ol li {
+            margin-bottom: 15px;
+            line-height: 1.5;
+            color: #444;
+            padding-left: 5px;
+        }
+        
+        
+        .instructions strong {
+            font-weight: 700;
+        }
+
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 0;
+        }
+
+        td {
+            color: #444;
+            font-size: 15px;
+        }
+
+        
+        tr:not(:last-child) td {
+            border-bottom: 1px solid #eee;
+        }
+
+        td:first-child {
+            padding-left: 20px; 
+        }
+
+        td:last-child {
+            font-weight: 500; 
+        }
+
+        
+        .prep-time {
+            margin-bottom: 25px;
+            padding: 20px; 
+            background-color: #fff7fc; 
+            border-radius: 10px; 
+        }
+
+        .prep-time p {
+            font-weight: 500; 
+            color: #92526c; 
+            margin-bottom: 8px;
+        }
+        
+        .prep-time ul {
+            list-style-type: disc; 
+            padding-left: 20px;
+            margin: 0;
+        }
+
+        .prep-time ul li {
+            margin-bottom: 8px;
+            color: #444; 
+            font-size: 15px;
+            list-style-position: outside;
+        }
+
+        .prep-time strong {
+            color: #333; 
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="recipe-card">
+        <div class="image-container ">
+            <img src="image-omelette.jpeg" alt="Готовый омлет со шпинатом">
+        </div>
+
+        <div class="content">
+            <h1>Simple Omelette Recipe</h1>
+            <p class="description">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+
+            <div class="prep-time">
+                <p>Preparation time</p>
+                <ul>
+                    <li><strong>Total:</strong> Approximately 10 minutes</li>
+                    <li><strong>Preparation:</strong> 5 minutes</li>
+                    <li><strong>Cooking:</strong> 5 minutes</li>
+                </ul>
+            </div>
+
+            <h2>Ingredients</h2>
+            <ul>
+                <li>2–3 large eggs</li> 
+
+                <li>Salt to taste</li>
+
+                <li>Pepper to taste</li>
+
+                <li>1 tablespoon of butter or oil</li>
+                
+                <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+            </ul>
+
+            <h2>Instructions</h2>
+            <div class="instructions">
+                <ol>
+                    <li><strong>Beat the eggs:</strong> In a bowl, beat the eggs with a pinch of salt and pepper until well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+                    <li><strong>Heat the pan:</strong> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+                    <li><strong>Cook the omelette:</strong> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+                    <li><strong>Add fillings (optional):</strong> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+                    <li><strong>Fold and serve:</strong> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+                    <li><strong>Enjoy:</strong> Serve hot, with additional salt and pepper if needed.</li>
+                </ol>
+            </div>
+
+            <h2>Nutrition</h2>
+            <p>The table below shows nutritional values per serving without the additional fillings.</p>
+            <table>
+                <tr>
+                    <td>Calories</td>
+                    <td>277 kcal</td>
+                </tr>
+                <tr>
+                    <td>Carbs</td>
+                    <td>0 g</td>
+                </tr>
+                <tr>
+                    <td>Protein</td>
+                    <td>20 g</td>
+                </tr>
+                <tr>
+                    <td>Fat</td>
+                    <td>22 g</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
